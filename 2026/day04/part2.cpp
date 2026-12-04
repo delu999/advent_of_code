@@ -1,27 +1,24 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-bool check(string barcode, string rep_str) {
-    for(int i = rep_str.size(); i < barcode.size(); i++) {
-        int crt_pos = i % rep_str.size();
+bool check(string barcode, int k) {
+    for(int i = k, crt_pos = 0; i < barcode.size(); i++) {
         if(barcode[i] == '?') continue;
-        if(rep_str[crt_pos] == '?') rep_str[crt_pos] = barcode[i];
-        else if(barcode[i] != rep_str[crt_pos]) return false;
+        crt_pos = i % k;
+        if(barcode[crt_pos] == '?') barcode[crt_pos] = barcode[i];
+        else if(barcode[i] != barcode[crt_pos]) return false;
     }
     return true;
 }
 
 int main() {
     string barcode, tmp;
-    while (cin >> tmp) barcode += tmp;
-    
-    string rep_str;
-    for(int k=6; k <= barcode.size(); k++) { // choose the size of the repeating string
-        for(int i = 0; i < k; i++) { // create the repeating string
-            rep_str += barcode[i];
+    while(cin >> tmp) barcode += tmp;
+
+    for(int k=1; k <= barcode.size(); k++) {
+        if(check(barcode, k)) {
+            cout << k;
+            break;
         }
-        if(check(barcode, rep_str)) break;
-        rep_str = "";
     }
-    cout << rep_str.size();
 }
