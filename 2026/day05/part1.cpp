@@ -31,21 +31,17 @@ int main() {
     string tmp;
     while(cin >> tmp) buttons.push_back(tmp);
 
-    vector<int> starting_numbers;
-    for(const string& x : buttons) {
-        if(isdigit(x[1]) && x[2] == ']') starting_numbers.push_back((int)(x[1] - '0'));
-        else if(x[1] == '0' && x[2] == '-') starting_numbers.push_back((int)(x[4] - '0')); // [0->9]
-    }
-
     unordered_set<int> solution={0};
 
-    for(int s : starting_numbers) {
-        solution.insert(s);
-        for(int i = 0; i < buttons.size(); i++) {
-            int crt = push_button(s, buttons[i]);
-            solution.insert(crt);
-            for(int j = 0; j < buttons.size(); j++){
-                solution.insert(push_button(crt, buttons[j]));
+    int crt_0 = 0, crt_1 = 0;
+    for(const auto& b : buttons) { // press once
+        crt_0 = push_button(0, b);
+        solution.insert(crt_0); 
+        for(int i = 0; i < buttons.size(); i++) { // press twice
+            crt_1 = push_button(crt_0, buttons[i]);
+            solution.insert(crt_1);
+            for(int j = 0; j < buttons.size(); j++){ // press thrice
+                solution.insert(push_button(crt_1, buttons[j]));
             }
         }   
     }

@@ -1,12 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-//[9] [*9] [/2] [1->9] [oct] [bksp]
-#include <string>
-#include <format>      // C++20
-#include <algorithm>
-using namespace std;
-
 int push_button(int n, const string& x) {
     switch (x.size()) {
         case 3: {                                   // [9]  append digit
