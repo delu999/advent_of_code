@@ -1,4 +1,4 @@
-with open("./day8/input.txt", "r") as f:
+with open("./2024/day08/input.txt", "r") as f:
     file = f.readlines()
 
 antennasWithPos = {}

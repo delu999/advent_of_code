@@ -25,7 +25,7 @@ def unique_paths(trailHeads, trailMap, rows, cols):
     return total_paths
 
 def part2():
-    tmpFile = open("./day10/input.txt", "r")
+    tmpFile = open("./2024/day10/input.txt", "r")
     trailMap = tmpFile.readlines()
     tmpFile.close()
     rows = len(trailMap)

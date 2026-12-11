@@ -1,4 +1,4 @@
-with open("./day4/input.txt", "r") as f: a = f.readlines()
+with open("./2024/day04/input.txt", "r") as f: a = f.readlines()
 sum = 0
 
 for i in range(len(a)-2):

@@ -1,4 +1,4 @@
-tmpFile = open("./day9/input.txt", "r")
+tmpFile = open("./2024/day09/input.txt", "r")
 puzzle_map = tmpFile.readline().strip()
 tmpFile.close()
 

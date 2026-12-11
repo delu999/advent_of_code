@@ -4,7 +4,7 @@ def add_to_visited(visited, key):
     else:
         visited[key] = 1
 
-with open("./day6/input.txt", "r") as f:
+with open("./2024/day06/input.txt", "r") as f:
     fileRows = f.readlines()
 
 rows = len(fileRows)

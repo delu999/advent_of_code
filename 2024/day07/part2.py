@@ -1,4 +1,4 @@
-with open("./day7/input.txt", "r") as f:
+with open("./2024/day07/input.txt", "r") as f:
     file = f.readlines()
 
 maxOp = 0

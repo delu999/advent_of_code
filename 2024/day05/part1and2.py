@@ -1,5 +1,5 @@
 fileRows = []
-with open("./day5/input.txt", "r") as f:
+with open("./2024/day05/input.txt", "r") as f:
     fileRows = f.readlines()
 
 ordList = []

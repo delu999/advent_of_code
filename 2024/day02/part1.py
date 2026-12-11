@@ -1,6 +1,6 @@
 sum = 0
 
-with open("./day2/input.txt", "r") as file:
+with open("./2024/day02/input.txt", "r") as file:
     for row in file:
         r = row.split(" ")
         arr = [int(str) for str in r]

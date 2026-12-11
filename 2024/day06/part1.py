@@ -1,4 +1,4 @@
-with open("./day6/input.txt", "r") as f:
+with open("./2024/day06/input.txt", "r") as f:
     fileRows = f.readlines()
 
 #get position of ^

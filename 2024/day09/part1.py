@@ -1,4 +1,4 @@
-tmpFile = open("./day9/input.txt", "r")
+tmpFile = open("./2024/day09/input.txt", "r")
 diskMap = list(tmpFile.readline())
 tmpFile.close()
 disk = []

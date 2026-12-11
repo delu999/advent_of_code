@@ -1,7 +1,7 @@
 firstList = []
 secondList = []
 
-with open("./day1/input.txt", "r") as file:
+with open("./2024/day01/input.txt", "r") as file:
     for row in file:
         split = row.split(" ")
         firstList.append(int(split[0]))

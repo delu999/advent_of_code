@@ -4,7 +4,7 @@ def findXMAS(string):
     return re.findall(r"(?=(XMAS))|(?=(SAMX))", string)
 
 arr = []
-with open("./day4/input.txt", "r") as f:
+with open("./2024/day04/input.txt", "r") as f:
     arr = f.readlines()
 
 cols = len(arr[0]) - 1

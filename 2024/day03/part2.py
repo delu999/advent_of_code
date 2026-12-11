@@ -1,6 +1,6 @@
 import re
 
-with open("./day3/input.txt", "r") as file:
+with open("./2024/day03/input.txt", "r") as file:
     matches = re.findall(r"(do\(\)|don't\(\)|mul\(\d+,\d+\))", file.read())
     enabled = True
     sum = 0
